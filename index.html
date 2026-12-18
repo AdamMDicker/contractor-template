@@ -440,8 +440,8 @@ form .btn{grid-column:1/-1;justify-self:start;margin-top:4px}
   <div class="wrap">
     <div class="side rv">
       <span class="tick" aria-hidden="true"></span>
-      <h2 class="h2" id="sv-title">What we build.</h2>
-      <p class="lead">Inside your home, from one room to the whole house.</p>
+      <h2 class="h2" id="sv-title" data-vibe="services-title">What we build.</h2>
+      <p class="lead" data-vibe="services-body">Inside your home, from one room to the whole house.</p>
     </div>
     <ol class="rows">
       <li class="rv" style="--d:0s"><h3>Kitchens</h3><p>Layouts, cabinetry, counters and lighting, built to the plan we wrote together.</p></li>
@@ -911,5 +911,7 @@ if (reduced()) pinToFinalStates();
 document.addEventListener('visibilitychange', () => document.body.classList.toggle('paused', document.hidden));
 })();
 </script>
+<script type="module" src="./vibebackend/pilot.mjs"></script>
 </body>
 </html>
+
